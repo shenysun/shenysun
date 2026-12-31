@@ -1,33 +1,29 @@
-<p align="center">
-  <img src="./banner.svg" alt="skills-manager" width="880" />
-</p>
+### Hi, I'm shenysun
 
-<p align="center">
-  <a href="https://github.com/shenysun/skills-manager">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1400&color=3FB950&center=true&vCenter=true&width=640&lines=%E6%8A%80%E8%83%BD%E8%B6%8A%E8%A3%85%E8%B6%8A%E5%A4%9A%EF%BC%8CAgent+%E4%B8%8D%E6%98%AF%E5%8F%98%E5%BC%BA%EF%BC%8C%E6%98%AF%E5%85%88%E5%8F%98%E8%83%96%E3%80%82;Store+many+skills.+Wire+few.+Don't+feed+the+context." alt="typing" />
-  </a>
-</p>
+Full-stack & AI Agent engineer based in Beijing (7 years across **TypeScript**, **Go**, **Node.js**, and **Electron**).  
+Currently focused on agent runtimes, deterministic harnesses, context & cost engineering, and reliable long-running task execution.
 
-<p align="center">
-  <a href="https://github.com/shenysun/skills-manager"><img src="https://img.shields.io/github/stars/shenysun/skills-manager?style=flat&color=3fb950" alt="stars" /></a>
-  <a href="https://github.com/shenysun/skills-manager"><img src="https://img.shields.io/github/license/shenysun/skills-manager?style=flat&color=8b949e" alt="license" /></a>
-  <img src="https://img.shields.io/badge/npx-skills--manager--cli_web-3fb950?style=flat&logo=npm&logoColor=white" alt="npx" />
-</p>
+### Selected Work
+
+- **[skills-manager](https://github.com/shenysun/skills-manager)** (`225★` · `npx skills-manager-cli`)  
+  Local-first hub to manage and distribute agent skills across 70+ coding agents (Claude Code, Cursor, Codex, etc.). Tracks resident token cost, detects subdirectory updates, and runs zero-LLM offline CI trigger tests. *Store many skills. Wire few. Don't flood the context.*
+
+- **[bots](https://github.com/shenysun/bots)** (`TypeScript` · `Fastify` · `Drizzle / MySQL` · `Electron` · `5 ADRs`)  
+  Multi-bot AI workspace decoupling cloud reasoning (`@anthropic-ai/claude-agent-sdk`) from remote execution targets (E2B cloud sandbox & local desktop host via a reverse Machine Bridge). Built on a multiplexed WebSocket gateway with cursor replay, cross-device in-band approval for side-effect tools, and zero-parser multimodal attachment handoff.
+
+- **[geometry-for-agents](https://github.com/shenysun/geometry-for-agents)** ([Live Demo](https://shenysun.github.io/geometry-for-agents/))  
+  Open-source 2D/3D geometry spec editor separating deterministic structure from LLM generation. Authors structured JSON specs as the source of truth so downstream agents generate interactive courseware without geometric distortion.
+
+- **Open Source**  
+  Merged custom response language support in [eyaltoledano/claude-task-master#510](https://github.com/eyaltoledano/claude-task-master/pull/510) (`28.6k★`).
+
+### Engineering Principles
+
+- **Harness over hand-patching** — encode conventions, static checks, and verification scripts into the repo so coding agents fail fast and stay reliable on real codebases.
+- **Explicit deterministic boundaries** — let models handle reasoning and synthesis; keep state machines, schemas, permissions, and verification assertions deterministic.
+- **Honest verification** — single-entry E2E and state verification that records skipped paths explicitly and never allows relaxed assertions to mask failures.
 
 ---
 
-### 现在在做
-
-**[skills-manager](https://github.com/shenysun/skills-manager)** — 本地优先的 Agent 技能仓库。  
-技能收进一份 hub，再按需接入 Claude / Cursor / Codex。不是一股脑塞进运行时目录。
-
-```sh
-npx skills-manager-cli web
-```
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=shenysun&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=e6edf3" alt="stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/pin/?username=shenysun&repo=skills-manager&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=e6edf3" alt="skills-manager" />
-</p>
-
-以前做游戏客户端 / 工具链（Egret、Cocos、Electron、Web）。现在在做 Agent 应用开发、技能的收纳和分发。
+Previously worked on large-scale interactive classroom clients and HTML5 game engines (Electron, Vue 3, Cocos, Egret).  
+Site: [shenysun.top](https://shenysun.top) · Email: `shenysun@163.com`
