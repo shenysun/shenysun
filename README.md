@@ -1,6 +1,6 @@
 ### Hi, I'm shenysun
 
-Full-stack & AI Agent engineer based in Beijing (7 years across **TypeScript**, **Go**, **Node.js**, and **Electron**).  
+Full-stack & AI Agent engineer in Beijing (7 years across **TypeScript**, **Go**, **Node.js**, and **Electron**), passionate about open source.  
 Currently focused on agent runtimes, deterministic harnesses, context & cost engineering, and reliable long-running task execution.
 
 ### What I'm Building
